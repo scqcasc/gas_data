@@ -47,6 +47,7 @@ struct RateCache {
 }
 
 /// Resolves ~/.local/gas-data/fx_cache.json
+///
 fn get_cache_path() -> Result<PathBuf, Box<dyn std::error::Error>> {
     let home_dir = dirs::home_dir().ok_or("Could not locate home directory")?;
     let cache_dir = home_dir.join(".local").join("gas-data");
