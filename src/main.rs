@@ -5,7 +5,9 @@ const LITRES_PER_US_GALLON: f64 = 3.785411784;
 
 #[derive(ValueEnum, Clone, Debug, PartialEq)]
 enum Direction {
+    #[value(alias = "u2c")]
     UsdToCad,
+    #[value(alias = "c2u")]
     CadToUsd,
 }
 
